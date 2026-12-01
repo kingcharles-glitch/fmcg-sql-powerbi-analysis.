@@ -2,8 +2,7 @@
 
 An end-to-end analytics project: importing raw sales files into SQL Server, cleaning and linking the data, answering business questions with SQL, and presenting the results in a Power BI dashboard.
 
-![Dashboard](dashboard.png)
-
+![Dashboard](dashboard.png.png)
 ## Project goal
 
 Understand where revenue comes from, which products sell the most, and how healthy order fulfilment is, using a relational database built from flat files.
