@@ -1,1 +1,0 @@
-# fmcg-sql-powerbi-analysis.
